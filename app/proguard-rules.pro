@@ -1,0 +1,5 @@
+-keepattributes *Annotation*, Signature, InnerClasses, EnclosingMethod
+-keep class kotlinx.serialization.** { *; }
+-keep class com.replayradio.android.data.model.** { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**
